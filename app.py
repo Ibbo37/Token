@@ -88,32 +88,7 @@ SINGLE_CREATE_SCOPE = (
     "system/QuestionnaireResponse.create system/ServiceRequest.create system/Task.create"
 )
 
-# Production single-patient scope: read + write + update + delete
-SINGLE_PROD_SCOPE = (
-    # ---- read ----
-    "system/AllergyIntolerance.read system/Basic.read system/Binary.read "
-    "system/CarePlan.read system/CareTeam.read system/ChargeItem.read system/Condition.read "
-    "system/Coverage.read system/Device.read system/DiagnosticReport.read "
-    "system/DocumentReference.read system/Encounter.read system/FamilyMemberHistory.read "
-    "system/Goal.read system/Immunization.read system/Location.read "
-    "system/Media.read system/Medication.read system/MedicationAdministration.read "
-    "system/MedicationDispense.read system/MedicationRequest.read system/Observation.read "
-    "system/Organization.read system/Patient.read system/Practitioner.read "
-    "system/PractitionerRole.read system/Procedure.read system/Provenance.read "
-    "system/Questionnaire.read system/QuestionnaireResponse.read system/RelatedPerson.read "
-    "system/ServiceRequest.read system/Specimen.read "
-    # ---- write ----
-    "system/AllergyIntolerance.write system/ChargeItem.write system/Communication.write "
-    "system/Condition.write system/Coverage.write system/DocumentReference.write "
-    "system/Encounter.write system/Immunization.write system/MedicationRequest.write "
-    "system/MedicationStatement.write system/Observation.write system/Patient.write "
-    "system/ServiceRequest.write system/Task.write "
-    # ---- update ----
-    "system/Coverage.update system/Encounter.update system/Immunization.update "
-    "system/MedicationAdministration.update system/Patient.update system/ServiceRequest.update "
-    # ---- delete ----
-    "system/Coverage.delete system/Organization.delete"
-)
+SINGLE_PROD_SCOPE = SINGLE_READ_SCOPE
 
 BULK_READ_SCOPE = (
     "system/AllergyIntolerance.read system/Binary.read "
