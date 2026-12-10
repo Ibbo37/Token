@@ -185,7 +185,7 @@ ENVIRONMENTS = {
         "client_id": "38W1oSu4X_LKOpJEAB-55HwLX9AOdWbNSBkBb1ipdic",
         "token_url": PROD_TOKEN_URL,
         "fhir_base": FHIR_BASE["prod"],
-        "scope":     join_scopes(SINGLE_PROD_SCOPE),
+        "scope":     join_scopes(SINGLE_READ_SCOPE, SINGLE_WRITE_SCOPE),
     },
     # Read + create/update/delete. Same client_id as singleprod.
     "singleprodwrite": {
